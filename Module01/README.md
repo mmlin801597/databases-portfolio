@@ -316,46 +316,6 @@ I used Datasette to explore the SQLite database through a browser.
 - [Datasette query results JSON](./datasette-query-results.json)
 - [Datasette CNC-01 data](./datasette-cnc-01.csv)
 
-### References
-
-- [Datasette Documentation](https://docs.datasette.io/)
-- [Datasette Getting Started](https://docs.datasette.io/en/stable/getting_started.html)
-- [Datasette Installation](https://docs.datasette.io/en/stable/installation.html)
-
----
-
-# 📚 Articles and References
-
-These are the main articles and documentation that helped me understand the concepts used in Module 01.
-
-## SQLite
-
-- [SQLite Documentation](https://sqlite.org/docs.html) — official SQLite documentation.
-- [SQLite Command-Line Shell](https://sqlite.org/cli.html) — documentation for the `sqlite3` command-line interface.
-- [SQLite Quick Start](https://sqlite.org/quickstart.html) — beginner introduction to SQLite.
-- [About SQLite](https://sqlite.org/about.html) — overview of SQLite.
-
-## Python and uv
-
-- [uv Documentation](https://docs.astral.sh/uv/) — documentation for the Python package and project manager.
-- [uv Projects](https://docs.astral.sh/uv/concepts/projects/) — documentation for Python project environments and dependencies.
-
-## Datasette
-
-- [Datasette Documentation](https://docs.datasette.io/) — official Datasette documentation.
-- [Datasette Getting Started](https://docs.datasette.io/en/stable/getting_started.html) — introduction to exploring SQLite databases.
-- [Datasette Installation](https://docs.datasette.io/en/stable/installation.html) — installation information.
-
-## Git and GitHub
-
-- [Git Documentation](https://git-scm.com/doc) — official Git documentation.
-- [GitHub Documentation](https://docs.github.com/) — GitHub documentation for repositories and collaboration.
-
-## Database Concepts
-
-- [Entity–Relationship Model](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model) — background reference for database modelling.
-- [Relational Database](https://en.wikipedia.org/wiki/Relational_database) — general background reference for relational databases.
-
 ---
 
 # 🤝 Interaction with Others
@@ -395,28 +355,6 @@ I learned that database work is not only about writing SQL. I also need to check
 ### Full Reflection
 
 [Read my Module01 Reflection](../Reflections/ref01.md)
-
----
-
-# 📁 Main Portfolio Files
-
-| File | Purpose |
-|---|---|
-| [`generate_telemetry.py`](./generate_telemetry.py) | Generates telemetry data |
-| [`load_telemetry.py`](./load_telemetry.py) | Loads telemetry into SQLite |
-| [`query_telemetry.py`](./query_telemetry.py) | Queries the database using Python |
-| [`queries.sql`](./queries.sql) | SQL queries used in Module01 |
-| [`task7_verification.py`](./task7_verification.py) | Verifies the LLM-generated query |
-| [`task7-ai-verification.md`](./task7-ai-verification.md) | Documents LLM query verification |
-| [`telemetry.csv`](./telemetry.csv) | Generated telemetry data |
-| [`telemetry.db`](./telemetry.db) | SQLite telemetry database |
-| [`telemetry-results.txt`](./telemetry-results.txt) | Query results |
-| [`result.json`](./result.json) | Query result in JSON format |
-| [`datasette.md`](./datasette.md) | Datasette documentation/evidence |
-| [`toolbox.md`](./toolbox.md) | Toolchain notes |
-| [`shell-power.md`](./shell-power.md) | PowerShell/shell notes |
-| [`sql-island.md`](./sql-island.md) | SQL practice notes |
-| [`telemetry-reflection.md`](./telemetry-reflection.md) | Module reflection |
 
 ---
 
