@@ -209,7 +209,7 @@ The result was checked against the actual database instead of being accepted onl
 
 # 🧪 Task Evidence
 
-## Task — Portfolio Setup
+## Task 1 — Portfolio Setup
 
 I created my personal database portfolio and organized my work into module folders.
 
@@ -221,7 +221,7 @@ I created my personal database portfolio and organized my work into module folde
 
 ---
 
-## Task — GitHub and Version Control
+## Task 2 — GitHub and Version Control
 
 I learned how to clone the course template, work with Git, and keep my project organized.
 
@@ -233,7 +233,7 @@ I learned how to clone the course template, work with Git, and keep my project o
 
 ---
 
-## Task — Reproducible Environment
+## Task 3 — Reproducible Environment
 
 I verified my Python and database toolchain using `uv`.
 
@@ -251,7 +251,7 @@ I verified my Python and database toolchain using `uv`.
 
 ---
 
-## Task — SQLite Shell
+## Task 4 — SQLite Shell
 
 I used the SQLite command-line shell to create and inspect databases and run SQL queries.
 
@@ -269,7 +269,7 @@ I used the SQLite command-line shell to create and inspect databases and run SQL
 
 ---
 
-## Task — Generate Telemetry
+## Task 5 — Generate Telemetry
 
 I created a Python script to generate telemetry data for three machines.
 
@@ -280,7 +280,7 @@ I created a Python script to generate telemetry data for three machines.
 
 ---
 
-## Task — Load Telemetry into SQLite
+## Task 6 — Load Telemetry into SQLite
 
 I loaded the generated telemetry CSV into SQLite and created the `readings` table.
 
@@ -292,7 +292,7 @@ I loaded the generated telemetry CSV into SQLite and created the `readings` tabl
 
 ---
 
-## Task — Query Telemetry with Python
+## Task 7 — Query Telemetry with Python
 
 I used Python to query the SQLite database and save the results.
 
@@ -304,7 +304,7 @@ I used Python to query the SQLite database and save the results.
 
 ---
 
-## Task — Explore with Datasette
+## Task 8 — Explore with Datasette
 
 I used Datasette to explore the SQLite database through a browser.
 
@@ -394,7 +394,7 @@ I learned that database work is not only about writing SQL. I also need to check
 
 ### Full Reflection
 
-[Read my Module01 Reflection](./telemetry-reflection.md)
+[Read my Module01 Reflection](./Reflections/ref01.md)
 
 ---
 
