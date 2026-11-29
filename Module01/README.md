@@ -14,7 +14,7 @@ The portfolio provides evidence of my work through SQL queries, Python scripts, 
 
 ### Evidence
 
-- [Module01 Reflection](./telemetry-reflection.md)
+- [Module01 Reflection](../Reflections/ref01.md)
 - [Shell and terminal notes](./shell-power.md)
 - [SQL notes](./sql-island.md)
 - [Toolbox notes](./toolbox.md)
@@ -394,7 +394,7 @@ I learned that database work is not only about writing SQL. I also need to check
 
 ### Full Reflection
 
-[Read my Module01 Reflection](./Reflections/ref01.md)
+[Read my Module01 Reflection](../Reflections/ref01.md)
 
 ---
 
