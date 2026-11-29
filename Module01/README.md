@@ -1,74 +1,440 @@
-# Module 1
+# Module 01 — Introduction & Local-First Foundations
 
-## Learning Goals
+## 🎯 Learning Goals
 
-By the end of this module, I can:
+By the end of Module 01, I learned how the database course works, how to build my GitHub portfolio, how to set up the database toolchain, how SQLite works as a local embedded database, how to load and query real data, and why database results should always be verified.
 
-1. Explain how the class works, including its challenge- and project-based approach, portfolio assessment, and moving draft boundary.
-2. Set up a personal portfolio from the course template and use a `.gitignore` that keeps databases and secrets out of Git.
-3. Set up and verify the course toolchain reproducibly with `uv`, Python, SQLite, DuckDB, Datasette, and related tools.
-4. Use a measurement to explain the difference between embedded and client/server databases, and why a local application may not need a separate server.
-5. Load real rows into SQLite and query them from Python using bound parameters.
-6. Run an LLM-generated query and verify its result and behavior before trusting it.
+---
 
-**Planned focus:** Use the machine telemetry data to practice SQL and verify query results before relying on them.
+## 🎓 Learning Goal 1 — Understand the course and portfolio approach
 
-These goals follow the [official Module 1 specification](../Course_Materials/01-introduction-and-local-first.md).
+The course uses a problem-based and portfolio-based approach. Instead of only following lectures, I worked through practical tasks, tested commands, investigated problems, and documented my results.
 
-## Task Inspirations
+The portfolio provides evidence of my work through SQL queries, Python scripts, database files, results, screenshots, and reflections.
 
-- Inspiration 1
-     I am motivated to deepen my understanding of database design and development. I want to improve my SQL skills and learn how to create efficient, reliable, and well-structured databases. I am particularly interested in applying theoretical knowledge to practical projects. My goal is to develop the technical skills needed to solve real-world data management challenges.
+### Evidence
 
-- Inspiration 2
-    I am interested in understanding how databases store, organize, and process information efficiently. I want to explore database optimization, data security, and performance improvement. Through practical exercises and projects, I aim to strengthen my analytical and problem-solving skills. My goal is to build a solid foundation for applying database technologies in my future career.
+- [Module01 Reflection](./telemetry-reflection.md)
+- [Shell and terminal notes](./shell-power.md)
+- [SQL notes](./sql-island.md)
+- [Toolbox notes](./toolbox.md)
 
-## Task Personal Profile
+### Course Reference
 
-    My name is Myo Min Lin, and I am originally from Myanmar (Burma). I am currently in my third semester of the undergraduate Mechatronics and Automation program, taught in English, at Hochschule Bielefeld (HSBI), Germany. During my previous semesters, I gained foundational knowledge of C and C++ programming, which helped me develop my logical thinking and problem-solving skills.I am particularly interested in the connection between programming, automation, and engineering applications. I enjoy learning how technical systems work and how software can be used to control, improve, and optimize them. As I continue my studies, I aim to expand my technical knowledge, strengthen my practical programming abilities, and gain experience in applying theoretical concepts to real-world engineering problems. I am motivated to learn new technologies, take on challenging projects, and continuously improve my skills to prepare myself for a successful future career in mechatronics and automation.
+- [Course Module 01 — Introduction & Local-First Foundations](https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-databases-10d/modules/01-introduction-and-local-first-foundations.md)
+- [Course Module Index](https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-databases-10d/modules/00-index.md)
 
-## Task What is IoT
+---
 
-Domains and included areas:
-    -Industrial IoT: Factory automation, machine monitoring, predictive maintenance, and smart manufacturing.
+## 🐙 Learning Goal 2 — Set up my GitHub portfolio
 
-    -Smart Homes and Buildings: Smart lighting, temperature control, security systems, and energy management.
+I created my own GitHub repository from the course template and cloned it to my computer.
 
-    -Healthcare and Agriculture: Remote patient monitoring, wearable devices, soil sensors, and automated irrigation.
+I learned how to work with Git and GitHub through VS Code and the terminal.
 
-    -Smart Cities and Transportation: Traffic management, smart parking, vehicle tracking, and environmental monitoring.
+I also learned why `.gitignore` is important. Database files such as `.db` files should normally not be committed to the repository because they are generated data and can become large.
 
-Commonly used (data) protocols:
-    -MQTT (Message Queuing Telemetry Transport): A lightweight protocol used to send data between IoT devices and servers. It is ideal for sensors and devices with limited bandwidth.
+### Evidence
 
-    -HTTP/HTTPS (Hypertext Transfer Protocol): Used for communication between IoT devices and web servers through request-and-response messages. HTTPS provides encryption for secure data transmission.
+- [Main Portfolio README](../README.md)
+- [`.gitignore`](../.gitignore)
+- [GitHub](https://github.com/)
 
-    -CoAP (Constrained Application Protocol): A lightweight protocol designed for small IoT devices with limited memory and processing power. It is commonly used in low-power sensor networks.
+My Module01 folder contains the scripts, SQL files, notes, and results that document my work.
 
-Typical devices (appliance or micro controller):
-    -ESP32 Microcontroller: A low-cost microcontroller with built-in Wi-Fi and Bluetooth, commonly used for sensor monitoring, smart home systems, and automation projects.
+---
 
-    -Arduino: A microcontroller platform used to read sensor data and control actuators such as motors, LEDs, and relays.
+## 🛠️ Learning Goal 3 — Set up the reproducible toolchain with `uv`
 
-    -Raspberry Pi: A small single-board computer used for IoT gateways, data processing, and connecting devices to databases or cloud services.
+I set up the database development environment using `uv`.
 
-Challenges:
-    -security and Privacy: Connected devices can be vulnerable to cyberattacks and unauthorized access to personal or sensitive data.
+The toolchain included Python, SQLite, DuckDB, Datasette, and related tools.
 
-    -Connectivity and Compatibility: Unstable internet connections and different communication standards can make it difficult for devices to communicate reliably.
+I used `uv` to run Python scripts and database tools without depending on a manually configured Python installation.
 
-    -Power and Data Management: Many IoT devices have limited battery life and storage capacity, making efficient energy use and data processing important.
+### Evidence
 
-## Reflection 1
-[Reflection 1](../Reflections/ref01.md)
-I found .schema most useful because it shows a table's structure, including its column names and data types.
+- [uv-check.py](./uv-check.py)
+- [uv-check-output.txt](./uv-check-output.txt)
+- [`pyproject.toml`](../pyproject.toml)
+- [`uv.lock`](../uv.lock)
+- [Toolbox notes](./toolbox.md)
 
-### Task 8: Publish Data with Datasette
+### Useful References
 
-- **Table view screenshot:** `datasette-filtered-view.png`
-- **Filtered CSV export:** `datasette-cnc-01.csv`
-- **Single-row URL:** `http://127.0.0.1:8001/telemetry/readings/1`
-- **Total readings:** 172,800
-- **Filtered readings for `cnc-01`:** 57,600
+- [uv Documentation](https://docs.astral.sh/uv/)
+- [uv Python Projects](https://docs.astral.sh/uv/concepts/projects/)
+- [SQLite Documentation](https://sqlite.org/docs.html)
+- [SQLite Command-Line Shell](https://sqlite.org/cli.html)
 
-**Result:** Datasette successfully displayed the telemetry database, filtered readings by machine, and exported the filtered results as CSV.
+The SQLite documentation provides information about the SQLite database engine and its command-line interface.
+
+---
+
+## 🗄️ Learning Goal 4 — Understand embedded databases and client/server databases
+
+I learned the difference between an embedded database and a client/server database.
+
+SQLite is an embedded database. The database is stored as a local file and the application can access it directly without running a separate database server.
+
+For this module, I worked with a local SQLite database and measured the size and number of rows rather than only relying on theory.
+
+### Evidence
+
+- [SQLite telemetry database](./telemetry.db)
+- [Telemetry results](./telemetry-results.txt)
+- [Shell and PowerShell notes](./shell-power.md)
+- [SQL island notes](./sql-island.md)
+
+My telemetry database contains **172,800 readings** from three machines.
+
+The local SQLite database allowed me to work with the data without starting a separate database server.
+
+### Useful References
+
+- [SQLite Documentation](https://sqlite.org/docs.html)
+- [SQLite — About](https://sqlite.org/about.html)
+- [SQLite Quick Start](https://sqlite.org/quickstart.html)
+
+---
+
+# 📊 Learning Goal 5 — Load real data into SQLite and query it from Python
+
+I generated telemetry data for three machines:
+
+- `cnc-01`
+- `cnc-02`
+- `cnc-03`
+
+I created a CSV dataset, loaded it into SQLite, and queried the database using SQL and Python.
+
+This helped me understand the complete workflow:
+
+**Python → CSV → SQLite → SQL query → result**
+
+### Evidence
+
+- [generate_telemetry.py](./generate_telemetry.py)
+- [telemetry.csv](./telemetry.csv)
+- [telemetry.db](./telemetry.db)
+- [load_telemetry.py](./load_telemetry.py)
+- [query_telemetry.py](./query_telemetry.py)
+- [queries.sql](./queries.sql)
+- [telemetry-results.txt](./telemetry-results.txt)
+- [result.json](./result.json)
+
+### Database Result
+
+The final telemetry database contains:
+
+**172,800 readings**
+
+The data represents telemetry readings from three machines.
+
+### SQL Evidence
+
+The SQL queries used to explore the telemetry database are documented in:
+
+- [queries.sql](./queries.sql)
+
+### Python Evidence
+
+The Python scripts used for generation, loading, and querying are:
+
+- [generate_telemetry.py](./generate_telemetry.py)
+- [load_telemetry.py](./load_telemetry.py)
+- [query_telemetry.py](./query_telemetry.py)
+
+---
+
+# 🌐 Datasette — Explore the SQLite Database
+
+I also used Datasette to explore the SQLite database through a web interface.
+
+Datasette allowed me to view tables, rows, and query results through a browser instead of using only the SQLite command line.
+
+### Evidence
+
+- [datasette.md](./datasette.md)
+- [Datasette query results CSV](./datasette-query-results.csv)
+- [Datasette query results JSON](./datasette-query-results.json)
+- [Datasette filtered view](./datasette-filtered-view.png)
+- [Datasette CNC-01 dataset](./datasette-cnc-01.csv)
+
+### Useful References
+
+- [Datasette Documentation](https://docs.datasette.io/)
+- [Datasette Getting Started](https://docs.datasette.io/en/stable/getting_started.html)
+- [Datasette Installation](https://docs.datasette.io/en/stable/installation.html)
+
+---
+
+# 🔍 Learning Goal 6 — Verify Before Trusting an LLM-Generated Query
+
+One of the most important lessons from Module 01 was:
+
+> **Verify before you trust.**
+
+I used an LLM-generated SQL query and did not simply assume that the answer was correct.
+
+Instead, I:
+
+1. Ran the SQL query.
+2. Checked the result.
+3. Compared the result with the actual database.
+4. Documented the verification process.
+
+This helped me understand that an LLM can generate a query that looks correct but still needs to be tested against real data.
+
+### Evidence
+
+- [task7_verification.py](./task7_verification.py)
+- [task7-ai-verification.md](./task7-ai-verification.md)
+- [queries.sql](./queries.sql)
+- [telemetry-results.txt](./telemetry-results.txt)
+
+### My Verified Result
+
+The telemetry query produced the following average values:
+
+| Machine | Average value |
+|---|---:|
+| `cnc-03` | 60.4340 |
+| `cnc-01` | 60.3685 |
+| `cnc-02` | 60.3572 |
+
+The result was checked against the actual database instead of being accepted only because the SQL query looked reasonable.
+
+---
+
+# 🧪 Task Evidence
+
+## Task — Portfolio Setup
+
+I created my personal database portfolio and organized my work into module folders.
+
+### Evidence
+
+- [Portfolio README](../README.md)
+- [Module01 folder](./)
+- [`.gitignore`](../.gitignore)
+
+---
+
+## Task — GitHub and Version Control
+
+I learned how to clone the course template, work with Git, and keep my project organized.
+
+### Evidence
+
+- [Project files](../)
+- [`.gitignore`](../.gitignore)
+- [Portfolio README](../README.md)
+
+---
+
+## Task — Reproducible Environment
+
+I verified my Python and database toolchain using `uv`.
+
+### Evidence
+
+- [uv-check.py](./uv-check.py)
+- [uv-check-output.txt](./uv-check-output.txt)
+- [`pyproject.toml`](../pyproject.toml)
+- [`uv.lock`](../uv.lock)
+
+### References
+
+- [uv Documentation](https://docs.astral.sh/uv/)
+- [uv Projects](https://docs.astral.sh/uv/concepts/projects/)
+
+---
+
+## Task — SQLite Shell
+
+I used the SQLite command-line shell to create and inspect databases and run SQL queries.
+
+### Evidence
+
+- [shell-power.md](./shell-power.md)
+- [sql-island.md](./sql-island.md)
+- [tour.db](./tour.db)
+- [tour.sql](./tour.sql)
+
+### References
+
+- [SQLite Command-Line Shell](https://sqlite.org/cli.html)
+- [SQLite Quick Start](https://sqlite.org/quickstart.html)
+
+---
+
+## Task — Generate Telemetry
+
+I created a Python script to generate telemetry data for three machines.
+
+### Evidence
+
+- [generate_telemetry.py](./generate_telemetry.py)
+- [telemetry.csv](./telemetry.csv)
+
+---
+
+## Task — Load Telemetry into SQLite
+
+I loaded the generated telemetry CSV into SQLite and created the `readings` table.
+
+### Evidence
+
+- [load_telemetry.py](./load_telemetry.py)
+- [telemetry.db](./telemetry.db)
+- [queries.sql](./queries.sql)
+
+---
+
+## Task — Query Telemetry with Python
+
+I used Python to query the SQLite database and save the results.
+
+### Evidence
+
+- [query_telemetry.py](./query_telemetry.py)
+- [telemetry-results.txt](./telemetry-results.txt)
+- [result.json](./result.json)
+
+---
+
+## Task — Explore with Datasette
+
+I used Datasette to explore the SQLite database through a browser.
+
+### Evidence
+
+- [datasette.md](./datasette.md)
+- [Datasette filtered view](./datasette-filtered-view.png)
+- [Datasette query results CSV](./datasette-query-results.csv)
+- [Datasette query results JSON](./datasette-query-results.json)
+- [Datasette CNC-01 data](./datasette-cnc-01.csv)
+
+### References
+
+- [Datasette Documentation](https://docs.datasette.io/)
+- [Datasette Getting Started](https://docs.datasette.io/en/stable/getting_started.html)
+- [Datasette Installation](https://docs.datasette.io/en/stable/installation.html)
+
+---
+
+# 📚 Articles and References
+
+These are the main articles and documentation that helped me understand the concepts used in Module 01.
+
+## SQLite
+
+- [SQLite Documentation](https://sqlite.org/docs.html) — official SQLite documentation.
+- [SQLite Command-Line Shell](https://sqlite.org/cli.html) — documentation for the `sqlite3` command-line interface.
+- [SQLite Quick Start](https://sqlite.org/quickstart.html) — beginner introduction to SQLite.
+- [About SQLite](https://sqlite.org/about.html) — overview of SQLite.
+
+## Python and uv
+
+- [uv Documentation](https://docs.astral.sh/uv/) — documentation for the Python package and project manager.
+- [uv Projects](https://docs.astral.sh/uv/concepts/projects/) — documentation for Python project environments and dependencies.
+
+## Datasette
+
+- [Datasette Documentation](https://docs.datasette.io/) — official Datasette documentation.
+- [Datasette Getting Started](https://docs.datasette.io/en/stable/getting_started.html) — introduction to exploring SQLite databases.
+- [Datasette Installation](https://docs.datasette.io/en/stable/installation.html) — installation information.
+
+## Git and GitHub
+
+- [Git Documentation](https://git-scm.com/doc) — official Git documentation.
+- [GitHub Documentation](https://docs.github.com/) — GitHub documentation for repositories and collaboration.
+
+## Database Concepts
+
+- [Entity–Relationship Model](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model) — background reference for database modelling.
+- [Relational Database](https://en.wikipedia.org/wiki/Relational_database) — general background reference for relational databases.
+
+---
+
+# 🤝 Interaction with Others
+
+Working with my group was helpful during Module 01.
+
+My friend **Sebastian helped me clone the template from the professor's GitHub repository** at the beginning. This was useful because I was still learning how GitHub and repositories worked.
+
+I also discussed problems with my group during the practical tasks. Comparing ideas and discussing problems helped me understand the database concepts and solve technical issues.
+
+---
+
+# 🛠️ Problems and Troubleshooting
+
+During Module 01, I had several technical problems, especially with the terminal, SQLite, file paths, Python, and Datasette.
+
+Some commands did not work as expected, so I had to test different approaches and check the actual output.
+
+### Evidence
+
+- [Shell and PowerShell notes](./shell-power.md)
+- [SQL island notes](./sql-island.md)
+- [Toolbox notes](./toolbox.md)
+
+These problems were useful because they helped me become more confident with the command line and database tools.
+
+---
+
+# 📝 Reflection
+
+My biggest take-away from Module 01 is:
+
+> **“Do not just trust that it works — verify it.”**
+
+I learned that database work is not only about writing SQL. I also need to check the actual data, test the query, understand the tools, and document the evidence.
+
+### Full Reflection
+
+[Read my Module01 Reflection](./telemetry-reflection.md)
+
+---
+
+# 📁 Main Portfolio Files
+
+| File | Purpose |
+|---|---|
+| [`generate_telemetry.py`](./generate_telemetry.py) | Generates telemetry data |
+| [`load_telemetry.py`](./load_telemetry.py) | Loads telemetry into SQLite |
+| [`query_telemetry.py`](./query_telemetry.py) | Queries the database using Python |
+| [`queries.sql`](./queries.sql) | SQL queries used in Module01 |
+| [`task7_verification.py`](./task7_verification.py) | Verifies the LLM-generated query |
+| [`task7-ai-verification.md`](./task7-ai-verification.md) | Documents LLM query verification |
+| [`telemetry.csv`](./telemetry.csv) | Generated telemetry data |
+| [`telemetry.db`](./telemetry.db) | SQLite telemetry database |
+| [`telemetry-results.txt`](./telemetry-results.txt) | Query results |
+| [`result.json`](./result.json) | Query result in JSON format |
+| [`datasette.md`](./datasette.md) | Datasette documentation/evidence |
+| [`toolbox.md`](./toolbox.md) | Toolchain notes |
+| [`shell-power.md`](./shell-power.md) | PowerShell/shell notes |
+| [`sql-island.md`](./sql-island.md) | SQL practice notes |
+| [`telemetry-reflection.md`](./telemetry-reflection.md) | Module reflection |
+
+---
+
+# ✅ Final Take-away
+
+Module 01 gave me a practical foundation for the database course.
+
+I learned how to:
+
+- Work with GitHub and a portfolio repository.
+- Use `uv` to manage my development environment.
+- Work with SQLite from the command line.
+- Generate and load real telemetry data.
+- Query SQLite using SQL and Python.
+- Explore database data using Datasette.
+- Document my work with evidence.
+- Test an LLM-generated SQL query instead of blindly trusting it.
+
+The most important lesson I learned is:
+
+**“Verify before you trust.”**
