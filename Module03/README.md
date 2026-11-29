@@ -90,48 +90,6 @@ My complete Module 03 reflection is available here:
 
 ---
 
-## 📚 Articles and References
-
-### SQLite
-
-- [SQLite Documentation](https://sqlite.org/docs.html) — Official SQLite documentation.
-- [SQLite EXPLAIN QUERY PLAN](https://sqlite.org/eqp.html) — Documentation for understanding SQLite query plans.
-- [SQLite Query Planner](https://sqlite.org/queryplanner.html) — Explains how SQLite chooses query plans and uses indexes.
-- [SQLite Query Optimizer Overview](https://sqlite.org/optoverview.html) — Overview of SQLite query optimization.
-- [SQLite CREATE INDEX](https://sqlite.org/lang_createindex.html) — Official documentation for indexes.
-- [SQLite Window Functions](https://sqlite.org/windowfunctions.html) — Official documentation for window functions.
-
-### Python and SQLite
-
-- [Python sqlite3 Documentation](https://docs.python.org/3/library/sqlite3.html) — Documentation for using SQLite from Python.
-
-### SQL Injection
-
-- [OWASP SQL Injection Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html) — Guidance on preventing SQL injection with parameterized queries.
-
----
-
-## 📌 Main Module Files
-
-- `warehouse.db` — SQLite database used for the SQL experiments.
-- `setup.sql` — Database setup and sample data.
-- `bench.py` — Index benchmarking script.
-- `benchmark-results.md` — Benchmark results and observations.
-- `injection_demo.py` — SQL injection demonstration.
-- `injection-notes.md` — Notes and results from the injection experiment.
-- `plan-safari.py` — Query-plan experiments.
-- `plan-safari.md` — Query-plan observations.
-- `profile_verify.py` — Query verification.
-- `profile-notes.md` — Profiling notes.
-- `profile-results.txt` — Profiling results.
-- `sql-notes.md` — SQL, query-plan, and security notes.
-- `task1-plan.md` — Task 1 query and plan work.
-- `task1-plan-output.txt` — Actual SQLite plan output.
-- `task4-relational-algebra.md` — Relational algebra work.
-- `task5-window-subquery.md` — Window-function and subquery comparison.
-
----
-
 ## 🔍 Verification
 
 The work in this module was tested using actual SQLite queries and measured execution times.
