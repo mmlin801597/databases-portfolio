@@ -19,11 +19,6 @@ The portfolio provides evidence of my work through SQL queries, Python scripts, 
 - [SQL notes](./sql-island.md)
 - [Toolbox notes](./toolbox.md)
 
-### Course Reference
-
-- [Course Module 01 — Introduction & Local-First Foundations](https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-databases-10d/modules/01-introduction-and-local-first-foundations.md)
-- [Course Module Index](https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-databases-10d/modules/00-index.md)
-
 ---
 
 ## 🐙 Learning Goal 2 — Set up my GitHub portfolio
@@ -60,15 +55,6 @@ I used `uv` to run Python scripts and database tools without depending on a manu
 - [`uv.lock`](../uv.lock)
 - [Toolbox notes](./toolbox.md)
 
-### Useful References
-
-- [uv Documentation](https://docs.astral.sh/uv/)
-- [uv Python Projects](https://docs.astral.sh/uv/concepts/projects/)
-- [SQLite Documentation](https://sqlite.org/docs.html)
-- [SQLite Command-Line Shell](https://sqlite.org/cli.html)
-
-The SQLite documentation provides information about the SQLite database engine and its command-line interface.
-
 ---
 
 ## 🗄️ Learning Goal 4 — Understand embedded databases and client/server databases
@@ -89,12 +75,6 @@ For this module, I worked with a local SQLite database and measured the size and
 My telemetry database contains **172,800 readings** from three machines.
 
 The local SQLite database allowed me to work with the data without starting a separate database server.
-
-### Useful References
-
-- [SQLite Documentation](https://sqlite.org/docs.html)
-- [SQLite — About](https://sqlite.org/about.html)
-- [SQLite Quick Start](https://sqlite.org/quickstart.html)
 
 ---
 
@@ -160,12 +140,6 @@ Datasette allowed me to view tables, rows, and query results through a browser i
 - [Datasette query results JSON](./datasette-query-results.json)
 - [Datasette filtered view](./datasette-filtered-view.png)
 - [Datasette CNC-01 dataset](./datasette-cnc-01.csv)
-
-### Useful References
-
-- [Datasette Documentation](https://docs.datasette.io/)
-- [Datasette Getting Started](https://docs.datasette.io/en/stable/getting_started.html)
-- [Datasette Installation](https://docs.datasette.io/en/stable/installation.html)
 
 ---
 
@@ -261,11 +235,6 @@ I used the SQLite command-line shell to create and inspect databases and run SQL
 - [sql-island.md](./sql-island.md)
 - [tour.db](./tour.db)
 - [tour.sql](./tour.sql)
-
-### References
-
-- [SQLite Command-Line Shell](https://sqlite.org/cli.html)
-- [SQLite Quick Start](https://sqlite.org/quickstart.html)
 
 ---
 
