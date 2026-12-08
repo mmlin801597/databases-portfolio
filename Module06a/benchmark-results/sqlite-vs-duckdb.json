@@ -1,0 +1,105 @@
+{
+  "run_count": 5,
+  "queries": {
+    "dashboard": {
+      "result_rows": 350,
+      "equivalent": true,
+      "engines": {
+        "sqlite": {
+          "runs_ms": [
+            1663.412,
+            1680.854,
+            1667.573,
+            1647.697,
+            1698.363
+          ],
+          "median_ms": 1667.573,
+          "min_ms": 1647.697,
+          "max_ms": 1698.363,
+          "speedup_vs_sqlite": 1.0
+        },
+        "duckdb_snappy": {
+          "runs_ms": [
+            18.431,
+            14.752,
+            15.123,
+            15.356,
+            12.262
+          ],
+          "median_ms": 15.123,
+          "min_ms": 12.262,
+          "max_ms": 18.431,
+          "speedup_vs_sqlite": 110.271
+        },
+        "duckdb_zstd": {
+          "runs_ms": [
+            16.948,
+            15.757,
+            20.472,
+            14.06,
+            13.485
+          ],
+          "median_ms": 15.757,
+          "min_ms": 13.485,
+          "max_ms": 20.472,
+          "speedup_vs_sqlite": 105.834
+        }
+      }
+    },
+    "monthly": {
+      "result_rows": 1500,
+      "equivalent": true,
+      "engines": {
+        "sqlite": {
+          "runs_ms": [
+            1901.873,
+            1880.928,
+            1851.643,
+            1887.823,
+            1845.594
+          ],
+          "median_ms": 1880.928,
+          "min_ms": 1845.594,
+          "max_ms": 1901.873,
+          "speedup_vs_sqlite": 1.0
+        },
+        "duckdb_snappy": {
+          "runs_ms": [
+            47.808,
+            33.54,
+            37.371,
+            39.624,
+            33.502
+          ],
+          "median_ms": 37.371,
+          "min_ms": 33.502,
+          "max_ms": 47.808,
+          "speedup_vs_sqlite": 50.331
+        },
+        "duckdb_zstd": {
+          "runs_ms": [
+            37.917,
+            38.415,
+            37.398,
+            31.355,
+            32.926
+          ],
+          "median_ms": 37.398,
+          "min_ms": 31.355,
+          "max_ms": 38.415,
+          "speedup_vs_sqlite": 50.294
+        }
+      }
+    }
+  },
+  "environment": {
+    "python": "3.14.9",
+    "sqlite": "3.53.1",
+    "duckdb": "2.0.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+    "parquet_snappy_bytes": 2325330,
+    "parquet_zstd_bytes": 1384158,
+    "history_db_bytes": 112685056
+  }
+}

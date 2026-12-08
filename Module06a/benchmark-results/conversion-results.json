@@ -1,0 +1,46 @@
+{
+  "rows": 2000000,
+  "csv_rows": 200000,
+  "history": {
+    "rows": 2000000,
+    "sum_part_price": 21000000.0,
+    "min_date": "2026-01-01",
+    "max_date": "2028-06-27"
+  },
+  "parquet_snappy": {
+    "rows": 2000000,
+    "sum_part_price": 21000000.0,
+    "min_date": "2026-01-01",
+    "max_date": "2028-06-27"
+  },
+  "parquet_zstd": {
+    "rows": 2000000,
+    "sum_part_price": 21000000.0,
+    "min_date": "2026-01-01",
+    "max_date": "2028-06-27"
+  },
+  "sha256_row_fingerprint": "20867b5a2a3295d86d974378dd892d14c98b45ecccfef30c696ca28b42ee59e4",
+  "files": {
+    "module05_source_db_bytes": 40488960,
+    "original_csv_bytes": 10805002,
+    "history_db_bytes": 112685056,
+    "snappy_parquet_bytes": 2325330,
+    "zstd_parquet_bytes": 1384158
+  },
+  "compression_dashboard_ms": {
+    "snappy": [
+      16.545299964491278,
+      17.04429998062551,
+      16.37189998291433,
+      16.02350000757724,
+      16.006099991500378
+    ],
+    "zstd": [
+      15.922599995974451,
+      16.678699990734458,
+      15.591199975460768,
+      15.999099996406585,
+      16.362000023946166
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+query,engine,storage,result_rows,runs_ms,median_ms,min_ms,max_ms,speedup_vs_sqlite
+dashboard,sqlite,SQLite row store,350,1663.412;1680.854;1667.573;1647.697;1698.363,1667.573,1647.697,1698.363,1.0
+dashboard,duckdb_snappy,snappy,350,18.431;14.752;15.123;15.356;12.262,15.123,12.262,18.431,110.271
+dashboard,duckdb_zstd,zstd,350,16.948;15.757;20.472;14.060;13.485,15.757,13.485,20.472,105.834
+monthly,sqlite,SQLite row store,1500,1901.873;1880.928;1851.643;1887.823;1845.594,1880.928,1845.594,1901.873,1.0
+monthly,duckdb_snappy,snappy,1500,47.808;33.540;37.371;39.624;33.502,37.371,33.502,47.808,50.331
+monthly,duckdb_zstd,zstd,1500,37.917;38.415;37.398;31.355;32.926,37.398,31.355,38.415,50.294

@@ -1,0 +1,9 @@
+workload,engine,runs_ms,median_ms,min_ms,max_ms,rows
+single_row_inserts,sqlite,1.311;1.335;1.319;1.345;1.362,1.335,1.311,1.362,1000
+single_row_inserts,duckdb,598.413;565.383;585.368;601.520;588.048,588.048,565.383,601.52,1000
+repeated_batch_inserts,sqlite,0.730;0.742;0.785;0.739;0.753,0.742,0.73,0.785,1000
+repeated_batch_inserts,duckdb,600.788;549.227;587.012;563.295;563.906,563.906,549.227,600.788,1000
+point_lookups,sqlite,1.312;1.383;1.283;1.270;1.436,1.312,1.27,1.436,1000
+point_lookups,duckdb,522.624;486.807;517.427;512.218;527.368,517.427,486.807,527.368,1000
+small_selective_queries,sqlite,0.036;0.035;0.041;0.042;0.071,0.041,0.035,0.071,1000
+small_selective_queries,duckdb,5.650;5.631;6.823;5.798;6.677,5.798,5.631,6.823,1000
