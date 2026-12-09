@@ -1,7 +1,7 @@
 
 Author: Myo Min Lin
 
-My partner are
+My partners are
 - Sebastian,  [portfolio link](https://github.com/Emannual20/databases-portfolio/tree/main)
 - Jomarie,    [portfolio link](https://github.com/jmanuel08/database-jomportfolio)
 - Sanjay,     [portfolio link](https://github.com/yajnas-crpto/databases_portfolio_sanjay)
@@ -27,6 +27,8 @@ My personal profile and expectations, you can find [here](https://github.com/mml
 - [Module 5: Normalization vs. Denormalization](Module05/README.md) — [Reflection 5 prompts](Reflections/ref05.md); see the [official specification](Course_Materials/05-normalization-vs-denormalization.md).
 - [Module06a README — The Analytical Engine (DuckDB)](Module06a/README.md) — [Reflection 6a prompts](Reflections/ref06a.md); see the [official specification](Course_Materials/06a-duckdb-analytical-engine.md).
 - [Module06b README — Polyglot Persistence](Module06b/README.md) — [Reflection 6b prompts](Reflections/ref06b.md); see the [official specification](Course_Materials/06b-polyglot-persistence.md).
+- [Module 7: Final Project — Data Ingestion](Module07/README.md) — [Reflection 7](Reflections/ref07.md).
+
 
 ## Miscellanious
 
