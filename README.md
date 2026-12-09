@@ -24,9 +24,9 @@ My personal profile and expectations, you can find [here](https://github.com/mml
 - [Module 2: Data Contracts and Legacy Schema Audit](Module02/er-audit.md) — [Reflection 2](Reflections/ref02.md)
 - [Module 3: LLM-Assisted SQL and Query Profiling](Module03/task1-plan.md) — [Reflection 3](Reflections/ref03.md)
 - [Module 4: Integrity Constraints and Triggers](Module04/task1-evidence.md) — [Reflection 4](Reflections/ref04.md)
-- [Module 5: Normalization vs. Denormalization](Module05/README.md) — [Reflection 5 prompts](Reflections/ref05.md); see the [official specification](Course_Materials/05-normalization-vs-denormalization.md).
-- [Module06a README — The Analytical Engine (DuckDB)](Module06a/README.md) — [Reflection 6a prompts](Reflections/ref06a.md); see the [official specification](Course_Materials/06a-duckdb-analytical-engine.md).
-- [Module06b README — Polyglot Persistence](Module06b/README.md) — [Reflection 6b prompts](Reflections/ref06b.md); see the [official specification](Course_Materials/06b-polyglot-persistence.md).
+- [Module 5: Normalization vs. Denormalization](Module05/README.md) — [Reflection 5 prompts](Reflections/ref05.md)
+- [Module06a README — The Analytical Engine (DuckDB)](Module06a/README.md) — [Reflection 6a prompts](Reflections/ref06a.md)
+- [Module06b README — Polyglot Persistence](Module06b/README.md) — [Reflection 6b prompts](Reflections/ref06b.md)
 - [Module 7: Final Project — Data Ingestion](Module07/README.md) — [Reflection 7](Reflections/ref07.md).
 
 
