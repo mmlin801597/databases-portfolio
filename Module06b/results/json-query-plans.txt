@@ -1,0 +1,7 @@
+Expression-index predicate (same path, function expression):
+4 | 0 | 61 | SEARCH device USING INDEX ix_device_vendor (<expr>=?)
+14 | 0 | 0 | USE TEMP B-TREE FOR ORDER BY
+
+Arrow shorthand predicate (same path and value):
+3 | 0 | 216 | SCAN device
+12 | 0 | 0 | USE TEMP B-TREE FOR ORDER BY

@@ -49,3 +49,6 @@ I also documented the results in my portfolio, including the query plans, benchm
 Module03 taught me that writing correct SQL is only one part of database work. I also need to consider performance, security, and verification.
 
 The most important lesson I want to remember is: “Do not trust the query just because it gives an answer. Check the result, the execution plan, and the performance.”
+## AI-assisted query verification record — personal evidence needed
+
+For an auditable comparison, record the prompt and the query you actually received from an AI tool, then note how you checked its row set, edge cases, and query plan. The existing draft says the correlated form was produced by an LLM, but no prompt or session transcript is stored here. Confirm that claim from your own records before presenting it as firsthand evidence.

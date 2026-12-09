@@ -4,6 +4,8 @@ to remember interesting points of the session.
 
 They will be named ref01.md to refnn.md
 
+Module 6 is taught in two studios; its prompts are [ref06a](ref06a.md) and [ref06b](ref06b.md). Complete them in your own words after the sessions and peer discussion.
+
 As a reminder, we expect the following in a reflection:
 
 - What is your take-away, what do you want to remember, what would be your advice?

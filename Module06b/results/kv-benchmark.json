@@ -1,0 +1,246 @@
+{
+  "sessions_per_run": 50000,
+  "repeat_runs": 5,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.9",
+  "sqlite": "3.53.1",
+  "shelve_backend": "dbm.sqlite3",
+  "runs": [
+    {
+      "run": 1,
+      "rows": 50000,
+      "shelve_backend": "dbm.sqlite3",
+      "shelve_open_ms": 296.78899998543784,
+      "shelve_write_ms": 21101.810700027272,
+      "shelve_read_ms": 259.7384999971837,
+      "shelve_total_ms": 21361.549200024456,
+      "shelve_bytes": 4083712,
+      "sqlite_write_ms": 71.91550004063174,
+      "sqlite_read_ms": 2262.761300022248,
+      "sqlite_total_ms": 2334.67680006288,
+      "sqlite_bytes": 3321856,
+      "sqlite_city_filter_counts": [
+        [
+          "0",
+          12500
+        ],
+        [
+          "1",
+          12500
+        ],
+        [
+          "2",
+          12500
+        ],
+        [
+          "3",
+          12500
+        ]
+      ]
+    },
+    {
+      "run": 2,
+      "rows": 50000,
+      "shelve_backend": "dbm.sqlite3",
+      "shelve_open_ms": 6.400400015991181,
+      "shelve_write_ms": 19736.58029997023,
+      "shelve_read_ms": 245.55739999050274,
+      "shelve_total_ms": 19982.13769996073,
+      "shelve_bytes": 4083712,
+      "sqlite_write_ms": 55.07459997897968,
+      "sqlite_read_ms": 2102.4040000047535,
+      "sqlite_total_ms": 2157.478599983733,
+      "sqlite_bytes": 3321856,
+      "sqlite_city_filter_counts": [
+        [
+          "0",
+          12500
+        ],
+        [
+          "1",
+          12500
+        ],
+        [
+          "2",
+          12500
+        ],
+        [
+          "3",
+          12500
+        ]
+      ]
+    },
+    {
+      "run": 3,
+      "rows": 50000,
+      "shelve_backend": "dbm.sqlite3",
+      "shelve_open_ms": 8.243099960964173,
+      "shelve_write_ms": 18404.36690003844,
+      "shelve_read_ms": 243.5838999808766,
+      "shelve_total_ms": 18647.950800019316,
+      "shelve_bytes": 4083712,
+      "sqlite_write_ms": 52.501500002108514,
+      "sqlite_read_ms": 2067.9676000145264,
+      "sqlite_total_ms": 2120.469100016635,
+      "sqlite_bytes": 3321856,
+      "sqlite_city_filter_counts": [
+        [
+          "0",
+          12500
+        ],
+        [
+          "1",
+          12500
+        ],
+        [
+          "2",
+          12500
+        ],
+        [
+          "3",
+          12500
+        ]
+      ]
+    },
+    {
+      "run": 4,
+      "rows": 50000,
+      "shelve_backend": "dbm.sqlite3",
+      "shelve_open_ms": 6.601099972613156,
+      "shelve_write_ms": 19050.926199997775,
+      "shelve_read_ms": 248.1741000083275,
+      "shelve_total_ms": 19299.100300006103,
+      "shelve_bytes": 4083712,
+      "sqlite_write_ms": 52.2991000325419,
+      "sqlite_read_ms": 2153.817299986258,
+      "sqlite_total_ms": 2206.1164000188,
+      "sqlite_bytes": 3321856,
+      "sqlite_city_filter_counts": [
+        [
+          "0",
+          12500
+        ],
+        [
+          "1",
+          12500
+        ],
+        [
+          "2",
+          12500
+        ],
+        [
+          "3",
+          12500
+        ]
+      ]
+    },
+    {
+      "run": 5,
+      "rows": 50000,
+      "shelve_backend": "dbm.sqlite3",
+      "shelve_open_ms": 8.354000048711896,
+      "shelve_write_ms": 18155.8156000101,
+      "shelve_read_ms": 251.95459998212755,
+      "shelve_total_ms": 18407.77019999223,
+      "shelve_bytes": 4083712,
+      "sqlite_write_ms": 52.811099973041564,
+      "sqlite_read_ms": 2119.6349000092596,
+      "sqlite_total_ms": 2172.445999982301,
+      "sqlite_bytes": 3321856,
+      "sqlite_city_filter_counts": [
+        [
+          "0",
+          12500
+        ],
+        [
+          "1",
+          12500
+        ],
+        [
+          "2",
+          12500
+        ],
+        [
+          "3",
+          12500
+        ]
+      ]
+    }
+  ],
+  "summary": {
+    "shelve_write_ms": {
+      "runs_ms": [
+        21101.811,
+        19736.58,
+        18404.367,
+        19050.926,
+        18155.816
+      ],
+      "median_ms": 19050.926,
+      "min_ms": 18155.816,
+      "max_ms": 21101.811
+    },
+    "shelve_read_ms": {
+      "runs_ms": [
+        259.738,
+        245.557,
+        243.584,
+        248.174,
+        251.955
+      ],
+      "median_ms": 248.174,
+      "min_ms": 243.584,
+      "max_ms": 259.738
+    },
+    "shelve_total_ms": {
+      "runs_ms": [
+        21361.549,
+        19982.138,
+        18647.951,
+        19299.1,
+        18407.77
+      ],
+      "median_ms": 19299.1,
+      "min_ms": 18407.77,
+      "max_ms": 21361.549
+    },
+    "sqlite_write_ms": {
+      "runs_ms": [
+        71.916,
+        55.075,
+        52.502,
+        52.299,
+        52.811
+      ],
+      "median_ms": 52.811,
+      "min_ms": 52.299,
+      "max_ms": 71.916
+    },
+    "sqlite_read_ms": {
+      "runs_ms": [
+        2262.761,
+        2102.404,
+        2067.968,
+        2153.817,
+        2119.635
+      ],
+      "median_ms": 2119.635,
+      "min_ms": 2067.968,
+      "max_ms": 2262.761
+    },
+    "sqlite_total_ms": {
+      "runs_ms": [
+        2334.677,
+        2157.479,
+        2120.469,
+        2206.116,
+        2172.446
+      ],
+      "median_ms": 2172.446,
+      "min_ms": 2120.469,
+      "max_ms": 2334.677
+    }
+  },
+  "access_pattern": "write all 50,000 keys, then read each key once in the same order",
+  "equivalent_values_validated": true
+}

@@ -1,0 +1,89 @@
+{
+  "sqlite_version": "3.53.1",
+  "database": "C:\\Users\\Myo Min Lin\\database-portfolio\\Module06b\\polyglot.db",
+  "strict_table": true,
+  "expression_index_created": true,
+  "device_count": 3,
+  "json_extract_vendors": [
+    [
+      "cnc-01",
+      "Siemens"
+    ],
+    [
+      "cnc-02",
+      "Fanuc"
+    ],
+    [
+      "molder-07",
+      "Arburg"
+    ]
+  ],
+  "arrow_firmware": [
+    [
+      "cnc-01",
+      "4.2"
+    ],
+    [
+      "cnc-02",
+      "3.9"
+    ],
+    [
+      "molder-07",
+      "8.1"
+    ]
+  ],
+  "json_each_cnc01": [
+    [
+      "cnc-01",
+      "calibrated",
+      "2026-01-10"
+    ],
+    [
+      "cnc-01",
+      "firmware",
+      "4.2"
+    ],
+    [
+      "cnc-01",
+      "vendor",
+      "Siemens"
+    ]
+  ],
+  "vendor_filter_rows": [
+    [
+      "cnc-02"
+    ]
+  ],
+  "equivalent_results": true,
+  "invalid_json_rejected": "CHECK constraint failed: json_valid(meta)",
+  "plans": {
+    "json_extract": [
+      [
+        4,
+        0,
+        61,
+        "SEARCH device USING INDEX ix_device_vendor (<expr>=?)"
+      ],
+      [
+        14,
+        0,
+        0,
+        "USE TEMP B-TREE FOR ORDER BY"
+      ]
+    ],
+    "arrow_shorthand_same_path": [
+      [
+        3,
+        0,
+        216,
+        "SCAN device"
+      ],
+      [
+        12,
+        0,
+        0,
+        "USE TEMP B-TREE FOR ORDER BY"
+      ]
+    ]
+  }
+}
