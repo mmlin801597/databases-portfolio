@@ -14,6 +14,10 @@ This is my workload-based engineering recommendation from the measurements and o
 
 **If constrained to one engine, my current recommendation is SQLite** because the plant's 30-second operational writes and crash durability are the irreducible source-of-truth workload; analytical copies can be rebuilt from it. Month-end reporting latency would be the first trade-off as history grows, based on the two-million-row scan measurements. I will review this recommendation after peer defence.
 
+## Personal perspective
+
+Module 6b showed me that flexible JSON still needs deliberate rules: my `json_valid` check rejected malformed data, and the query plan used the vendor expression index only when the query matched its `json_extract` expression. In the 50,000-session benchmark, SQLite had the faster write and write-plus-read totals, while `shelve` had faster keyed reads. Because this run's `shelve` backend was `dbm.sqlite3`, I treat the result as evidence about these tested access patterns, not a universal ranking; SQLite's `GROUP BY` also answered a question across sessions directly. I connected to PostgreSQL through pgweb and tested a two-writer update with Jom, but I did not keep the outcome. When the server was stopped, the query failed with `connection refused`, which made the server-availability dependency concrete. These experiments taught me to match the engine to the workload, include operational costs, and be clear about what my evidence does and does not show.
+
 ## Peer defence — not yet recorded
 
 - Peer defence not yet recorded: add the neighbouring pod's challenge and your pod's response after the discussion.
