@@ -28,3 +28,7 @@
 ## Evidence files
 - `defect-queries.sql` — the five SQL queries.
 - `defect-results.txt` — their saved results.
+
+### Terminal evidence
+
+- [Defect query results](./pictures/defect-query-results.png)

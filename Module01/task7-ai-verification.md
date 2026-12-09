@@ -36,6 +36,10 @@ The query executed successfully against my local SQLite database.
 
 SQLite scans the readings table and uses temporary structures for grouping and sorting. A full-table scan is expected because the query has no suitable index.
 
+### Terminal evidence
+
+- [Task 7 query results and EXPLAIN QUERY PLAN](./pictures/task7-query-plan.png)
+
 ## 5. Verification reflection
 
 The model correctly used `AVG()` to calculate the average spindle load, `GROUP BY` to calculate a separate average for each machine, and descending order to rank the results. I verified the query by running it against my SQLite database and checking its execution plan. The plan showed a full-table scan and temporary structures for grouping and sorting. I also tested the incorrect condition `ts LIKE '%18%'`, which searches for the characters `18` anywhere in the timestamp rather than checking the time of day. This demonstrated why generated SQL must be tested rather than trusted automatically.

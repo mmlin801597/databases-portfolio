@@ -89,6 +89,11 @@ SELECT part_no, COUNT(*) AS copies FROM part GROUP BY part_no;
 
 Observed grouped counts: `cnc-01=2`, `cnc-02=1`, `cnc-05=1`; `Beier=2`, `Klaas=1`, `Werther=1`; one orphan job; `P-1001=1`, `P-1002=1`, `P-1003=2`. `cnc-05` is the invalid reference, and the duplicated part identifier is `P-1003`.
 
+### Terminal evidence
+
+- [Parts used per maintenance job](./pictures/er-audit-parts-used.png)
+- [Legacy database inspection, row counts, and orphan job query](./pictures/legacy-database-inspection.png)
+
 ## 4. Relationship Types
 
 - **1:1:** No clear one-to-one relationship is represented by the current data or schema.

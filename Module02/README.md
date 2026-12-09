@@ -15,6 +15,8 @@ I also practiced converting written descriptions into ER diagrams and checking r
 - [Task 1 — ER Audit](./er-audit.md)
 - [Mermaid ER modelling](./mermaid-lab.md)
 - [Legacy Schema](./legacy-schema.sql)
+- [Terminal screenshot: parts used per maintenance job](./pictures/er-audit-parts-used.png)
+- [Terminal screenshot: legacy database inspection and orphan job](./pictures/legacy-database-inspection.png)
 
 ---
 
@@ -38,6 +40,7 @@ I identified problems including:
 - [Defect Results](./defect-results.txt)
 - [Defect Audit](./defect-audit.md)
 - [Legacy Database](./legacy.db)
+- [Terminal screenshot: defect query results](./pictures/defect-query-results.png)
 
 ---
 
@@ -70,6 +73,7 @@ This helped me understand how application code and database constraints can work
 - [Contract Notes](./contract-notes.md)
 - [Python Contract](./contract.py)
 - [Contract DDL](./contract-ddl.sql)
+- [Terminal screenshot: generated contract DDL](./pictures/contract-ddl-output.png)
 
 ---
 
@@ -122,6 +126,8 @@ I then used ER/EER modelling to represent the intended structure of the database
 - [ER Audit](./er-audit.md)
 - [Mermaid Lab](./mermaid-lab.md)
 - [Legacy Schema](./legacy-schema.sql)
+- [Terminal screenshot: parts used per maintenance job](./pictures/er-audit-parts-used.png)
+- [Terminal screenshot: legacy database inspection and orphan job](./pictures/legacy-database-inspection.png)
 
 ---
 
@@ -145,6 +151,7 @@ These results showed why database constraints and proper relational modelling ar
 - [Defect Results](./defect-results.txt)
 - [Defect Audit](./defect-audit.md)
 - [Legacy Database](./legacy.db)
+- [Terminal screenshot: defect query results](./pictures/defect-query-results.png)
 
 ---
 
@@ -163,6 +170,7 @@ This helped me understand the connection between application-level validation an
 - [Python Contract](./contract.py)
 - [Contract Notes](./contract-notes.md)
 - [Contract DDL](./contract-ddl.sql)
+- [Terminal screenshot: generated contract DDL](./pictures/contract-ddl-output.png)
 
 ---
 

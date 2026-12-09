@@ -36,5 +36,5 @@ ORDER BY average_spindle_load DESC;
 The query results can be viewed and exported as CSV or JSON through Datasette.
 
 ## 5. Screenshot Evidence
-- Screenshot: `datasette-filtered-view.png`
+- Screenshot: [Datasette filtered view](./pictures/datasette-filtered-view.png)
 - The screenshot shows the filtered Datasette table from the previous task.

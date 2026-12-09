@@ -102,6 +102,7 @@ This helped me understand the complete workflow:
 - [queries.sql](./queries.sql)
 - [telemetry-results.txt](./telemetry-results.txt)
 - [result.json](./result.json)
+- [Terminal screenshot: 172,800-row count](./pictures/telemetry-row-count.png)
 
 ### Database Result
 
@@ -138,7 +139,7 @@ Datasette allowed me to view tables, rows, and query results through a browser i
 - [datasette.md](./datasette.md)
 - [Datasette query results CSV](./datasette-query-results.csv)
 - [Datasette query results JSON](./datasette-query-results.json)
-- [Datasette filtered view](./datasette-filtered-view.png)
+- [Datasette filtered view](./pictures/datasette-filtered-view.png)
 - [Datasette CNC-01 dataset](./datasette-cnc-01.csv)
 
 ---
@@ -164,6 +165,7 @@ This helped me understand that an LLM can generate a query that looks correct bu
 
 - [task7_verification.py](./task7_verification.py)
 - [task7-ai-verification.md](./task7-ai-verification.md)
+- [Terminal screenshot: verified query results and query plan](./pictures/task7-query-plan.png)
 - [queries.sql](./queries.sql)
 - [telemetry-results.txt](./telemetry-results.txt)
 
@@ -280,7 +282,7 @@ I used Datasette to explore the SQLite database through a browser.
 ### Evidence
 
 - [datasette.md](./datasette.md)
-- [Datasette filtered view](./datasette-filtered-view.png)
+- [Datasette filtered view](./pictures/datasette-filtered-view.png)
 - [Datasette query results CSV](./datasette-query-results.csv)
 - [Datasette query results JSON](./datasette-query-results.json)
 - [Datasette CNC-01 data](./datasette-cnc-01.csv)
