@@ -19,10 +19,9 @@ The preparation script checks the source schema and aggregates and does not over
 - [prepare.py](./prepare.py)
 - [Module 5 setup](../Module05/setup.sql)
 - [DuckDB notes and source provenance](./duckdb-notes.md)
-- [Original report CSV](./report_jobpart.csv)
-- [SQLite historical database](./history.db)
+- [Conversion results with source and generated file sizes](./benchmark-results/conversion-results.json)
 
-The generated database and other large local artifacts may be ignored by Git, so the scripts and recorded results document how they can be recreated.
+The generated database, CSV, and Parquet files are local artifacts and are intentionally not committed. The scripts and saved conversion results document how they can be recreated and validated.
 
 ---
 
@@ -50,6 +49,8 @@ I ran the same dashboard and monthly aggregation workloads against SQLite and Du
 | Monthly aggregation | 1,880.928 ms | 37.371 ms | 1,500 |
 
 For this generated two-million-row workload, DuckDB with Snappy was about 110 times faster on the dashboard and 50 times faster on the monthly query by median. Both engines returned equivalent results. These are measurements from one machine and one workload, not a general performance guarantee.
+
+The table above summarizes my local five-run measurements. A separate final seven-run comparison completed with my project partner is recorded in [the Friday team benchmark summary](./benchmark-results/friday-team-seven-run.md); its results are kept distinct from the local runs.
 
 ### Evidence
 
